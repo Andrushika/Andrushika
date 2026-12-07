@@ -1,0 +1,239 @@
+<svg width="480" height="270" viewBox="0 0 80 45" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="rounded-day">
+      <rect width="80" height="45" rx="2.5" ry="2.5"/>
+    </clipPath>
+    <clipPath id="win-day">
+      <rect x="6" y="5" width="19" height="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes blinkEye {
+      0%, 91%, 100% { opacity: 1; }
+      94%, 97% { opacity: 0; }
+    }
+    @keyframes typeA {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes typeB {
+      0%, 49% { opacity: 0; }
+      50%, 100% { opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 48% { opacity: 1; }
+      50%, 98% { opacity: 0.1; }
+      100% { opacity: 1; }
+    }
+    @keyframes headNod {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(0.5px); }
+    }
+    @keyframes steam1 {
+      0%   { transform: translateY(0px); opacity: 0; }
+      25%  { opacity: 0.75; }
+      75%  { opacity: 0.4; }
+      100% { transform: translateY(-4px); opacity: 0; }
+    }
+    @keyframes steam2 {
+      0%   { transform: translateY(0px); opacity: 0; }
+      30%  { opacity: 0.65; }
+      80%  { opacity: 0.35; }
+      100% { transform: translateY(-4px); opacity: 0; }
+    }
+    @keyframes noteFloat {
+      0%   { transform: translate(0px, 0px); opacity: 0; }
+      20%  { opacity: 0.9; }
+      80%  { opacity: 0.7; }
+      100% { transform: translate(2px, -4px); opacity: 0; }
+    }
+    @keyframes cloudDrift {
+      0%   { transform: translateX(0px); }
+      50%  { transform: translateX(4px); }
+      100% { transform: translateX(0px); }
+    }
+    .px-eye { animation: blinkEye 4.2s infinite; }
+    .px-arm-a { animation: typeA 0.36s steps(1) infinite; }
+    .px-arm-b { animation: typeB 0.36s steps(1) infinite; }
+    .px-cursor { animation: cursorBlink 1s steps(1) infinite; }
+    .px-head { animation: headNod 1.3s ease-in-out infinite; }
+    .px-steam-1 { animation: steam1 2.4s ease-out infinite; }
+    .px-steam-2 { animation: steam2 2.4s ease-out 1.2s infinite; }
+    .px-note { animation: noteFloat 2.8s ease-out infinite; }
+    .px-cloud { animation: cloudDrift 7s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#rounded-day)">
+    <!-- Warm sunlit cream wall & oak floor -->
+    <rect width="80" height="39" fill="#f5ede0"/>
+    <rect y="37" width="80" height="1" fill="#e2d4be"/>
+    <rect y="38" width="80" height="7" fill="#d8be98"/>
+    <rect y="40" width="80" height="1" fill="#ccaf86"/>
+    <rect y="43" width="80" height="1" fill="#ccaf86"/>
+
+    <!-- Soft stepped sunlight shaft from window -->
+    <rect x="6" y="21" width="19" height="3" fill="#fffbeb" opacity="0.5"/>
+    <rect x="9" y="24" width="18" height="3" fill="#fffbeb" opacity="0.4"/>
+    <rect x="12" y="27" width="16" height="2" fill="#fffbeb" opacity="0.3"/>
+    <rect x="15" y="38" width="16" height="4" fill="#fef3c7" opacity="0.45"/>
+
+    <!-- Window (daytime blue sky) -->
+    <rect x="5" y="4" width="21" height="16" fill="#8b5a2b"/>
+    <g clip-path="url(#win-day)">
+      <rect x="6" y="5" width="19" height="8" fill="#7dd3fc"/>
+      <rect x="6" y="13" width="19" height="4" fill="#bae6fd"/>
+      <rect x="6" y="17" width="19" height="2" fill="#e0f2fe"/>
+      <!-- Sun -->
+      <rect x="8" y="6" width="3" height="3" fill="#fde047"/>
+      <rect x="9" y="7" width="1" height="1" fill="#fef9c3"/>
+      <!-- Drifting fluffy clouds -->
+      <g class="px-cloud">
+        <rect x="11" y="9" width="4" height="1" fill="#ffffff"/>
+        <rect x="10" y="10" width="6" height="1" fill="#ffffff"/>
+        <rect x="20" y="7" width="3" height="1" fill="#ffffff" opacity="0.9"/>
+      </g>
+      <!-- Distant Tokyo skyline -->
+      <rect x="7" y="17" width="2" height="2" fill="#94a3b8"/>
+      <rect x="10" y="16" width="3" height="3" fill="#94a3b8"/>
+      <rect x="22" y="16" width="3" height="3" fill="#94a3b8"/>
+      <!-- Tokyo Tower in daylight -->
+      <rect x="18" y="6" width="1" height="3" fill="#f8fafc"/>
+      <rect x="18" y="9" width="1" height="2" fill="#ef4444"/>
+      <rect x="17" y="11" width="3" height="1" fill="#f8fafc"/>
+      <rect x="17" y="12" width="3" height="2" fill="#ef4444"/>
+      <rect x="16" y="14" width="5" height="1" fill="#f97316"/>
+      <rect x="16" y="15" width="5" height="1" fill="#f8fafc"/>
+      <rect x="16" y="16" width="2" height="1" fill="#ef4444"/>
+      <rect x="19" y="16" width="2" height="1" fill="#ef4444"/>
+      <rect x="15" y="17" width="2" height="2" fill="#dc2626"/>
+      <rect x="20" y="17" width="2" height="2" fill="#dc2626"/>
+    </g>
+
+    <!-- Window frame crossbar & sill -->
+    <rect x="14" y="5" width="1" height="14" fill="#8b5a2b" opacity="0.6"/>
+    <rect x="6" y="12" width="19" height="1" fill="#8b5a2b" opacity="0.45"/>
+    <rect x="4" y="20" width="23" height="1" fill="#a16207"/>
+
+    <!-- Floating Book Shelf -->
+    <rect x="38" y="11" width="18" height="1" fill="#a16207"/>
+    <rect x="39" y="12" width="1" height="1" fill="#854d0e"/>
+    <rect x="54" y="12" width="1" height="1" fill="#854d0e"/>
+    <rect x="40" y="7" width="2" height="4" fill="#0284c7"/>
+    <rect x="42" y="8" width="2" height="3" fill="#f59e0b"/>
+    <rect x="44" y="7" width="2" height="4" fill="#8b5cf6"/>
+    <rect x="47" y="9" width="3" height="2" fill="#e11d48"/>
+    <rect x="47" y="8" width="3" height="1" fill="#ffffff"/>
+    <rect x="52" y="9" width="2" height="2" fill="#c2410c"/>
+    <rect x="52" y="7" width="2" height="2" fill="#16a34a"/>
+
+    <!-- Desk Plant -->
+    <rect x="11" y="27" width="3" height="2" fill="#c2410c"/>
+    <rect x="10" y="26" width="5" height="1" fill="#ea580c"/>
+    <rect x="11" y="24" width="1" height="2" fill="#16a34a"/>
+    <rect x="12" y="23" width="1" height="3" fill="#22c55e"/>
+    <rect x="13" y="24" width="1" height="2" fill="#15803d"/>
+
+    <!-- Monitor -->
+    <rect x="17" y="17" width="14" height="10" fill="#475569"/>
+    <rect x="18" y="18" width="12" height="8" fill="#0f172a"/>
+    <rect x="19" y="19" width="4" height="1" fill="#38bdf8"/>
+    <rect x="24" y="19" width="3" height="1" fill="#a78bfa"/>
+    <rect x="20" y="21" width="7" height="1" fill="#4ade80"/>
+    <rect x="20" y="23" width="4" height="1" fill="#f472b6"/>
+    <rect class="px-cursor" x="25" y="23" width="1" height="1" fill="#f8fafc"/>
+    <rect x="23" y="27" width="2" height="2" fill="#64748b"/>
+    <rect x="21" y="28" width="6" height="1" fill="#64748b"/>
+
+    <!-- Keyboard -->
+    <rect x="30" y="28" width="7" height="1" fill="#64748b"/>
+    <rect x="31" y="28" width="1" height="1" fill="#e2e8f0"/>
+    <rect x="33" y="28" width="2" height="1" fill="#e2e8f0"/>
+
+    <!-- Chair -->
+    <rect x="46" y="21" width="2" height="11" fill="#475569"/>
+    <rect x="39" y="31" width="9" height="1" fill="#475569"/>
+    <rect x="42" y="32" width="2" height="5" fill="#64748b"/>
+    <rect x="40" y="37" width="6" height="1" fill="#64748b"/>
+    <rect x="39" y="38" width="1" height="1" fill="#334155"/>
+    <rect x="46" y="38" width="1" height="1" fill="#334155"/>
+
+    <!-- Pixel Character -->
+    <g class="px-head">
+      <rect x="39" y="14" width="7" height="2" fill="#1e293b"/>
+      <rect x="38" y="15" width="1" height="2" fill="#1e293b"/>
+      <rect x="45" y="15" width="2" height="4" fill="#1e293b"/>
+      <rect x="41" y="14" width="2" height="1" fill="#334155"/>
+      <rect x="39" y="16" width="6" height="5" fill="#fed7aa"/>
+      <rect class="px-eye" x="40" y="18" width="1" height="1" fill="#0f172a"/>
+      <rect x="41" y="19" width="1" height="1" fill="#fb7185" opacity="0.5"/>
+      <!-- Headphones & floating music note -->
+      <rect x="41" y="13" width="4" height="1" fill="#475569"/>
+      <rect x="44" y="14" width="1" height="3" fill="#64748b"/>
+      <rect x="43" y="17" width="2" height="3" fill="#0ea5e9"/>
+      <rect x="44" y="18" width="1" height="1" fill="#e0f2fe"/>
+      <g class="px-note">
+        <rect x="48" y="13" width="1" height="3" fill="#0284c7"/>
+        <rect x="49" y="13" width="2" height="1" fill="#0284c7"/>
+        <rect x="47" y="15" width="2" height="1" fill="#0284c7"/>
+      </g>
+    </g>
+
+    <!-- Hoodie & legs -->
+    <rect x="39" y="21" width="7" height="8" fill="#3b82f6"/>
+    <rect x="44" y="21" width="2" height="8" fill="#2563eb"/>
+    <rect x="40" y="21" width="4" height="1" fill="#60a5fa"/>
+    <rect x="38" y="29" width="7" height="2" fill="#334155"/>
+    <rect x="37" y="31" width="2" height="6" fill="#334155"/>
+    <rect x="35" y="37" width="4" height="1" fill="#ffffff"/>
+    <rect x="35" y="38" width="4" height="1" fill="#94a3b8"/>
+
+    <!-- Typing arms -->
+    <g class="px-arm-a">
+      <rect x="35" y="25" width="5" height="2" fill="#60a5fa"/>
+      <rect x="34" y="27" width="2" height="1" fill="#fed7aa"/>
+    </g>
+    <g class="px-arm-b">
+      <rect x="35" y="26" width="5" height="2" fill="#60a5fa"/>
+      <rect x="33" y="27" width="2" height="1" fill="#fed7aa"/>
+    </g>
+
+    <!-- Steaming Coffee Mug -->
+    <rect x="51" y="26" width="3" height="3" fill="#ffffff"/>
+    <rect x="54" y="27" width="1" height="1" fill="#cbd5e1"/>
+    <rect x="52" y="26" width="1" height="1" fill="#78350f"/>
+    <rect class="px-steam-1" x="52" y="24" width="1" height="1" fill="#a8a29e"/>
+    <rect class="px-steam-2" x="53" y="23" width="1" height="1" fill="#d6d3d1"/>
+
+    <!-- Desk -->
+    <rect x="9" y="29" width="50" height="2" fill="#b45309"/>
+    <rect x="9" y="29" width="50" height="1" fill="#d97706"/>
+    <rect x="11" y="31" width="2" height="8" fill="#92400e"/>
+    <rect x="56" y="31" width="2" height="8" fill="#92400e"/>
+
+    <!-- Badminton Racket + Shuttlecock -->
+    <rect x="64" y="18" width="3" height="1" fill="#0284c7"/>
+    <rect x="63" y="19" width="1" height="5" fill="#0284c7"/>
+    <rect x="67" y="19" width="1" height="5" fill="#0284c7"/>
+    <rect x="64" y="24" width="3" height="1" fill="#0284c7"/>
+    <rect x="64" y="19" width="3" height="5" fill="#ffffff" opacity="0.5"/>
+    <rect x="65" y="19" width="1" height="5" fill="#64748b" opacity="0.45"/>
+    <rect x="64" y="20" width="3" height="1" fill="#64748b" opacity="0.35"/>
+    <rect x="64" y="22" width="3" height="1" fill="#64748b" opacity="0.35"/>
+    <rect x="65" y="25" width="1" height="8" fill="#64748b"/>
+    <rect x="64" y="33" width="2" height="5" fill="#f59e0b"/>
+    <rect x="65" y="34" width="1" height="1" fill="#fef08a"/>
+    <rect x="65" y="36" width="1" height="1" fill="#fef08a"/>
+    <rect x="60" y="36" width="3" height="1" fill="#ffffff"/>
+    <rect x="60" y="37" width="2" height="1" fill="#e2e8f0"/>
+    <rect x="61" y="38" width="1" height="1" fill="#f59e0b"/>
+
+    <!-- Acoustic Guitar -->
+    <rect x="74" y="16" width="2" height="1" fill="#78350f"/>
+    <rect x="74" y="17" width="1" height="9" fill="#92400e"/>
+    <rect x="73" y="26" width="4" height="3" fill="#d97706"/>
+    <rect x="72" y="29" width="6" height="6" fill="#d97706"/>
+    <rect x="73" y="35" width="4" height="3" fill="#b45309"/>
+    <rect x="74" y="28" width="2" height="2" fill="#451a03"/>
+    <rect x="74" y="32" width="2" height="1" fill="#78350f"/>
+  </g>
+</svg>

@@ -1,4 +1,8 @@
-<img src="./room.svg" width="480" alt="Pixel art desk scene" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./room.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./room-day.svg" />
+  <img src="./room-day.svg" width="480" alt="Pixel art desk scene" />
+</picture>
 
 ### Hi, I'm Andrew 👋
 
