@@ -1,0 +1,9 @@
+<svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="6" cy="6" r="3.5" fill="#3fb950">
+    <animate attributeName="r" values="3.2;5.8;5.8" keyTimes="0;0.7;1" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0" keyTimes="0;0.7;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="6" cy="6" r="3.2" fill="#3fb950">
+    <animate attributeName="opacity" values="1;0.65;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

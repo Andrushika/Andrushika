@@ -1,0 +1,37 @@
+<img src="./room.svg" width="480" alt="Pixel art desk scene" />
+
+### Hi, I'm Andrew 👋
+
+<sub>`Andrushika` = Andrew + Yorushika (my favorite band). Yes, I know it's corny ¯\\\_(ツ)\_/¯</sub>
+
+From Taiwan. CS grad from NCKU, and spent a semester exchanging at Waseda in Tokyo.  
+Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these days.
+
+#### <img src="./live-dot.svg" width="10" height="10" alt="" /> &nbsp;Lately
+
+<!-- RECENT_PRS:START -->
+<p>
+<a href="https://github.com/apache/airflow/pull/74229"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/74229"><strong>Add --run to breeze verify to run the listed checks</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#74229</code> · Dec 7</sub>
+</p>
+
+<p>
+<a href="https://github.com/apache/airflow/pull/77586"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/77586"><strong>Run core tests and mypy when uv lock changes</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#77586</code> · Dec 7</sub>
+</p>
+
+<p>
+<a href="https://github.com/apache/airflow/pull/78127"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78127"><strong>Stop waiting for fork CI on PRs that change CI files</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78127</code> · Dec 6</sub>
+</p>
+
+<p>
+<a href="https://github.com/apache/airflow/pull/78129"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78129"><strong>Stop breeze leaving a container behind after each resource check</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78129</code> · Dec 6</sub>
+</p>
+
+<p>
+<a href="https://github.com/apache/airflow/pull/77463"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/77463"><strong>Block new mocks without spec or autospec in tests</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#77463</code> · Dec 6</sub>
+</p>
+<!-- RECENT_PRS:END -->
