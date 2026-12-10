@@ -15,6 +15,11 @@ Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these 
 
 <!-- RECENT_PRS:START -->
 <p>
+<a href="https://github.com/apache/airflow/pull/78559"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78559"><strong>Trigger targeted fork CI monitor runs on push to report status faster</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78559</code> · Dec 9</sub>
+</p>
+
+<p>
 <a href="https://github.com/apache/airflow/pull/74229"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/74229"><strong>Add --run to breeze verify to run the listed checks</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#74229</code> · Dec 7</sub>
 </p>
@@ -32,10 +37,5 @@ Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these 
 <p>
 <a href="https://github.com/apache/airflow/pull/78129"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78129"><strong>Stop breeze leaving a container behind after each resource check</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78129</code> · Dec 6</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/77463"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/77463"><strong>Block new mocks without spec or autospec in tests</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#77463</code> · Dec 6</sub>
 </p>
 <!-- RECENT_PRS:END -->
