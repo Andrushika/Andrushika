@@ -15,6 +15,11 @@ Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these 
 
 <!-- RECENT_PRS:START -->
 <p>
+<a href="https://github.com/apache/airflow/pull/79665"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79665"><strong>Stop unrelated clock reads and sleeps from breaking triggerer tests</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79665</code> · Dec 23</sub>
+</p>
+
+<p>
 <a href="https://github.com/apache/airflow/pull/79378"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79378"><strong>Speed up Task SDK client tests by reusing the Execution API app</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79378</code> · Dec 23</sub>
 </p>
@@ -32,10 +37,5 @@ Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these 
 <p>
 <a href="https://github.com/apache/airflow/pull/78380"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78380"><strong>List unused Airflow CI images after building or pulling one</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78380</code> · Dec 12</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/78454"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78454"><strong>Test airflowctl against released Airflow versions in CI</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78454</code> · Dec 12</sub>
 </p>
 <!-- RECENT_PRS:END -->
