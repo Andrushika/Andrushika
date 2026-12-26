@@ -4,12 +4,13 @@
   <img src="./room-day.svg" width="480" alt="Pixel art desk scene" />
 </picture>
 
-### Hi, I'm Andrew 👋
+### Hi, I'm Yu-Cheng Chang (Andrew) 👋
 
 <sub>`Andrushika` = Andrew + Yorushika (my favorite band). Yes, I know it's corny ¯\\\_(ツ)\_/¯</sub>
 
 From Taiwan. CS grad from NCKU, and spent a semester exchanging at Waseda in Tokyo.  
-Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these days.
+Mostly hanging out in [apache/airflow](https://github.com/apache/airflow) these days.  
+More about my work and publications at [andrushika.com](https://andrushika.com).
 
 #### <img src="./live-dot.svg" width="10" height="10" alt="" /> &nbsp;Lately
 
