@@ -16,6 +16,11 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 
 <!-- RECENT_PRS:START -->
 <p>
+<a href="https://github.com/apache/airflow/pull/79662"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79662"><strong>Retry and cache Swagger UI downloads to prevent docs CI 503s</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79662</code> · Dec 26</sub>
+</p>
+
+<p>
 <a href="https://github.com/apache/airflow/pull/79665"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79665"><strong>Stop unrelated clock reads and sleeps from breaking triggerer tests</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79665</code> · Dec 23</sub>
 </p>
@@ -33,10 +38,5 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 <p>
 <a href="https://github.com/apache/airflow/pull/69713"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/69713"><strong>Keep AirflowTaskTimeout when the timeout log write fails</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#69713</code> · Dec 17</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/78380"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/78380"><strong>List unused Airflow CI images after building or pulling one</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#78380</code> · Dec 12</sub>
 </p>
 <!-- RECENT_PRS:END -->
