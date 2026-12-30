@@ -16,6 +16,21 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 
 <!-- RECENT_PRS:START -->
 <p>
+<a href="https://github.com/vllm-project/vllm/pull/78109"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78109"><strong>[Bugfix][KV Offload][OBJ] Wait for in-flight transfers at shutdown</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#78109</code> · Dec 30</sub>
+</p>
+
+<p>
+<a href="https://github.com/vllm-project/vllm/pull/77888"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/77888"><strong>[Model] Remove GPU&lt;-&gt;CPU syncs from the MOSS-Audio encoder</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#77888</code> · Dec 30</sub>
+</p>
+
+<p>
+<a href="https://github.com/vllm-project/vllm/pull/78451"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78451"><strong>[MM][Perf] Capture exact encoder token budgets for Kimi-VL, Kimi-K2.5 and Kimi-K3</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#78451</code> · Dec 30</sub>
+</p>
+
+<p>
 <a href="https://github.com/apache/airflow/pull/79852"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79852"><strong>Fix stale Dag switches after a bulk pause during search</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79852</code> · Dec 29</sub>
 </p>
@@ -23,20 +38,5 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 <p>
 <a href="https://github.com/apache/airflow/pull/79886"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79886"><strong>Fix stale multi-select values in the Trigger form</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79886</code> · Dec 28</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/79870"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79870"><strong>Fix stale note previews when switching task instances in Grid</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79870</code> · Dec 28</sub>
-</p>
-
-<p>
-<a href="https://github.com/vllm-project/vllm/pull/78024"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78024"><strong>[MM][Perf] Capture exact encoder token budgets for Qwen-VL and GLM-4.1V</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#78024</code> · Dec 28</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/79662"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79662"><strong>Retry and cache Swagger UI downloads to prevent docs CI 503s</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79662</code> · Dec 26</sub>
 </p>
 <!-- RECENT_PRS:END -->
