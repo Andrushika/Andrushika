@@ -16,6 +16,11 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 
 <!-- RECENT_PRS:START -->
 <p>
+<a href="https://github.com/vllm-project/vllm/pull/79134"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/79134"><strong>[Bugfix][KV Offload] Fix wrong output when a Mamba state is loaded past the hit</strong></a><br/>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#79134</code> · Dec 31</sub>
+</p>
+
+<p>
 <a href="https://github.com/vllm-project/vllm/pull/78109"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78109"><strong>[Bugfix][KV Offload][OBJ] Wait for in-flight transfers at shutdown</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>vllm-project/vllm#78109</code> · Dec 30</sub>
 </p>
@@ -33,10 +38,5 @@ More about my work and publications at [andrushika.com](https://andrushika.com).
 <p>
 <a href="https://github.com/apache/airflow/pull/79852"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79852"><strong>Fix stale Dag switches after a bulk pause during search</strong></a><br/>
 <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79852</code> · Dec 29</sub>
-</p>
-
-<p>
-<a href="https://github.com/apache/airflow/pull/79886"><img src="./merged.svg" width="14" height="14" alt="merged" /></a>&nbsp; <a href="https://github.com/apache/airflow/pull/79886"><strong>Fix stale multi-select values in the Trigger form</strong></a><br/>
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>apache/airflow#79886</code> · Dec 28</sub>
 </p>
 <!-- RECENT_PRS:END -->
